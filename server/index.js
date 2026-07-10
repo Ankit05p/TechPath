@@ -21,21 +21,21 @@ app.use(fileUpload({
     useTempFiles: true,
     tempFileDir: '/tmp/'
 }));
-app.use(
-  cors({
-    origin: [
-      "http://localhost:5173",
-      // "https://techpath-vjwt.onrender.com",
-      process.env.FRONTEND_URL,
-    ],
-    credentials: true,
-  })
-);
 // app.use(
 //   cors({
-//     origin: "*",
+//     origin: [
+//       "http://localhost:5173",
+//       // "https://techpath-vjwt.onrender.com",
+//       process.env.FRONTEND_URL,
+//     ],
+//     credentials: true,
 //   })
 // );
+app.use(
+  cors({
+    origin: "*",
+  })
+);
 cloudinaryConnect.cloudinaryConnect();
 
 app.use("/api/v1/auth", userRoutes);
