@@ -3,7 +3,7 @@ import Logo1 from "../../../../assets/TimelineLogo/Logo1.svg";
 import Logo2 from "../../../../assets/TimelineLogo/Logo2.svg";
 import Logo3 from "../../../../assets/TimelineLogo/Logo3.svg";
 import Logo4 from "../../../../assets/TimelineLogo/Logo4.svg";
-import TimeLineImage from "../../../../assets/Image/TimeLineImage.png";
+import TimeLineImage from "../../../../assets/Image/TimelineImage.png";
 
 const TimeLine = [
     {
