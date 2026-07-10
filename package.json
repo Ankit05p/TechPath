@@ -1,0 +1,48 @@
+{
+  "name": "edtechproject",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "client": "vite",
+    "server": "nodemon ./server/index.js",
+    "both": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.12.0",
+    "@tailwindcss/vite": "^4.3.0",
+    "axios": "^1.17.0",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "react-dropzone": "^15.0.0",
+    "react-hook-form": "^7.79.0",
+    "react-icons": "^5.6.0",
+    "react-markdown": "^10.1.0",
+    "react-otp-input": "^3.1.1",
+    "react-redux": "^9.3.0",
+    "react-router-dom": "^7.16.0",
+    "react-star-ratings": "^2.3.0",
+    "react-stars": "^2.2.5",
+    "react-toastify": "^11.1.0",
+    "react-type-animation": "^3.2.0",
+    "redux": "^5.0.1",
+    "swiper": "^12.2.0",
+    "tailwindcss": "^4.3.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.29.0",
+    "@eslint/js": "^10.0.1",
+    "@rolldown/plugin-babel": "^0.2.3",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.1",
+    "babel-plugin-react-compiler": "^1.0.0",
+    "concurrently": "^10.0.3",
+    "eslint": "^10.3.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.2",
+    "globals": "^17.6.0",
+    "nodemon": "^3.1.14",
+    "vite": "^8.0.12"
+  }
+}
