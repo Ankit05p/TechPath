@@ -379,5 +379,5 @@ npm start
 
 **Ankit Patel**
 
-- GitHub: https://github.com/yourusername
-- LinkedIn: https://linkedin.com/in/yourprofile
+- GitHub: https://github.com/Ankit05p
+- LinkedIn: https://www.linkedin.com/in/ankit-patel-995697296
