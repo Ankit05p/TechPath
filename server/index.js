@@ -30,11 +30,11 @@ app.use(
     credentials: true,
   })
 );
-app.use(
-  cors({
-    origin: "*",
-  })
-);
+// app.use(
+//   cors({
+//     origin: "*",
+//   })
+// );
 cloudinaryConnect.cloudinaryConnect();
 
 app.use("/api/v1/auth", userRoutes);
