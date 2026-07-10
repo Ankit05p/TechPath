@@ -5,6 +5,7 @@ import { toast } from "react-toastify";
 import axios from "axios";
 import { setUser } from "../../redux/slices/profileSlice";
 import { resetCart } from "../../redux/slices/cartSlice";
+const BASE_URL = import.meta.env.VITE_BASE_URL;
 
 const {
   SENDOTP_API,
@@ -24,6 +25,8 @@ export function sendOTP(email, navigate) {
           email,
         },
       });
+
+      console.log("otp recived",response);
 
       if (!response.data.success) {
         throw new Error(response.data.message);
@@ -54,7 +57,7 @@ export function signUp(
 
     try {
       const response = await axios.post(
-        "http://localhost:4000/api/v1/auth/signup",
+        `${BASE_URL}/auth/signup`,
         {
           accountType,
           firstName,
