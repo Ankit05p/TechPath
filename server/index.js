@@ -22,12 +22,17 @@ app.use(fileUpload({
     tempFileDir: '/tmp/'
 }));
 // app.use(express.urlencoded({ extended: true }));
+// app.use(
+// 	cors({
+// 		origin:"http://localhost:5173",
+// 		credentials:true,
+// 	})
+// )
 app.use(
-	cors({
-		origin:"http://localhost:5173",
-		credentials:true,
-	})
-)
+  cors({
+    origin: "*",
+  })
+);
 cloudinaryConnect.cloudinaryConnect();
 
 app.use("/api/v1/auth", userRoutes);
