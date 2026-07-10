@@ -25,7 +25,8 @@ app.use(
   cors({
     origin: [
       "http://localhost:5173",
-      "https://techpath-vjwt.onrender.com",
+      // "https://techpath-vjwt.onrender.com",
+      process.env.FRONTEND_URL,
     ],
     credentials: true,
   })
